@@ -26,7 +26,6 @@ ICONS = {
     "image": '<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/>',
     "film": '<rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/>',
     "download": '<path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/>',
-    "scissors": '<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9"/><path d="M14.5 14.5L20 20"/><path d="M8.1 8.1L12 12"/>',
     "resize": '<path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/>',
     "palette": '<path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A4.7 4.7 0 0 0 21 9.7C21 5.9 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15.5" cy="7.5" r="1"/>',
     "folder": '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
@@ -40,7 +39,6 @@ ICONS = {
     "link": '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
     "globe": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>',
     "sun": '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
-    "clock": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
     "check": '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
     "chevron": '<path d="M6 9l6 6 6-6"/>',
     "clipboard": '<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 3h6v3H9z"/>',
@@ -177,7 +175,6 @@ def stylesheet() -> str:
     #NavButton:hover {{ background: {c['hover']}; }}
     #NavButton:checked {{ background: {c['accent']}; }}
     #NavText {{ font-size: 13px; background: transparent; }}
-    #Badge {{ background: {c['card2']}; color: {c['muted']}; border: 1px solid {c['border']}; border-radius: 9px; padding: 0px 7px; font-size: 10px; }}
     #SideLabel {{ color: {c['muted']}; font-size: 12px; }}
     #Separator {{ background: {c['border']}; max-height: 1px; min-height: 1px; }}
     #Title {{ font-size: 22px; font-weight: 600; }}
@@ -238,5 +235,4 @@ def stylesheet() -> str:
     #PreviewBox {{ background: {c['card2']}; border: 1px solid {c['border']}; border-radius: 10px; }}
     #VideoCard {{ background: {c['card2']}; border: 1px solid {c['border']}; border-radius: 10px; }}
     #VideoTitle {{ font-size: 15px; font-weight: 600; }}
-    #ComingTitle {{ font-size: 20px; font-weight: 600; }}
     """

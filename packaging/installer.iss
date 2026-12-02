@@ -1,6 +1,6 @@
 #define AppVersion GetEnv("YUKIHO_VERSION")
 #if AppVersion == ""
-  #define AppVersion "1.0.4"
+  #define AppVersion "1.0.5"
 #endif
 
 [Setup]
@@ -20,7 +20,7 @@ DisableWelcomePage=no
 DisableReadyPage=yes
 PrivilegesRequired=lowest
 OutputDir=..\dist
-OutputBaseFilename=YukihoTools-Setup
+OutputBaseFilename=Yukiho-Setup
 SetupIconFile=..\assets\icon.ico
 UninstallDisplayIcon={app}\YukihoTools.exe
 UninstallDisplayName=Yukiho Tools

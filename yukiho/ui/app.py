@@ -18,12 +18,12 @@ from yukiho.i18n import _, get_language, set_language, system_language
 from yukiho.ui import theme
 from yukiho.ui.pages import PAGES, SettingsPage
 from yukiho.ui.theme import C
-from yukiho.ui.widgets import LoadingOverlay, ThumbLoader, label
+from yukiho.ui.widgets import LoadingOverlay, ThumbLoader
 
 
 
 class NavButton(QPushButton):
-    def __init__(self, icon_name: str, text: str, badge: str = ""):
+    def __init__(self, icon_name: str, text: str):
         super().__init__()
         self.setObjectName("NavButton")
         self.setCheckable(True)
@@ -40,12 +40,6 @@ class NavButton(QPushButton):
             w.setAttribute(Qt.WA_TransparentForMouseEvents)
             lay.addWidget(w)
         lay.addStretch(1)
-        if badge:
-            b = label(badge, "Badge")
-            b.setFixedHeight(18)
-            b.setAlignment(Qt.AlignCenter)
-            b.setAttribute(Qt.WA_TransparentForMouseEvents)
-            lay.addWidget(b)
         self.toggled.connect(self._refresh)
         self._refresh(False)
 
@@ -129,15 +123,15 @@ class MainWindow(QMainWindow):
         group = QButtonGroup(bar)
         group.setExclusive(True)
 
-        def add(key: str, icon_name: str, text: str, badge: str = "") -> None:
-            b = NavButton(icon_name, text, badge)
+        def add(key: str, icon_name: str, text: str) -> None:
+            b = NavButton(icon_name, text)
             b.clicked.connect(lambda checked=False, k=key: self.show_page(k))
             group.addButton(b)
             v.addWidget(b)
             self.nav[key] = b
 
         for cls in PAGES:
-            add(cls.key, cls.icon, _(cls.nav or cls.title), _("Em breve") if cls.coming_soon else "")
+            add(cls.key, cls.icon, _(cls.nav or cls.title))
         v.addStretch(1)
         sep = QFrame()
         sep.setObjectName("Separator")

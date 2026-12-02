@@ -108,7 +108,6 @@ class ToolPage(QWidget):
     kinds: tuple[str, ...] = ("image",)
     run_text = "Converter"
     uses_files = True
-    coming_soon = False
     drop_height = 190
 
     def __init__(self, win):
@@ -125,9 +124,6 @@ class ToolPage(QWidget):
         root.setContentsMargins(30, 26, 30, 20)
         root.setSpacing(16)
         root.addLayout(self._header())
-        if self.coming_soon:
-            self._build_coming(root)
-            return
         scroll = QScrollArea()
         scroll.setWidgetResizable(True)
         scroll.setFrameShape(QFrame.NoFrame)
@@ -152,24 +148,6 @@ class ToolPage(QWidget):
 
     def _header(self) -> QHBoxLayout:
         return page_header(self.icon, _(self.title), _(self.subtitle))
-
-    def _build_coming(self, root: QVBoxLayout) -> None:
-        card = Card()
-        card.box.setContentsMargins(40, 60, 40, 60)
-        card.box.setAlignment(Qt.AlignCenter)
-        ic = QLabel()
-        ic.setFixedHeight(60)
-        ic.setPixmap(theme.pixmap("clock", C["accent"], 46))
-        ic.setAlignment(Qt.AlignCenter)
-        card.box.addWidget(ic)
-        t = label(_("Em breve"), "ComingTitle")
-        t.setAlignment(Qt.AlignCenter)
-        card.box.addWidget(t)
-        m = label(_("Essa ferramenta está sendo melhorada e volta numa próxima versão do Yukiho Tools."), "Muted", wrap=True)
-        m.setAlignment(Qt.AlignCenter)
-        card.box.addWidget(m)
-        root.addWidget(card)
-        root.addStretch(1)
 
     def build(self, layout: QVBoxLayout) -> None:
         card, form = options_card()
@@ -765,15 +743,6 @@ class DownloadPage(ToolPage):
         return result
 
 
-class RemoveBgPage(ToolPage):
-    key = "bg"
-    icon = "scissors"
-    nav = "Remover fundo"
-    title = "Remover fundo"
-    subtitle = "Tira o fundo das fotos automaticamente."
-    coming_soon = True
-
-
 class IntEdit(QLineEdit):
     def __init__(self, value: int):
         super().__init__(str(value))
@@ -1332,4 +1301,4 @@ class ColorPage(ToolPage):
         return images.process_file(path, out_dir, opts["fmt"], fn, ctx, 92, suffix=suffix)
 
 
-PAGES = [FileConvertPage, MediaConvertPage, DownloadPage, ResizePage, ColorPage, RemoveBgPage]
+PAGES = [FileConvertPage, MediaConvertPage, DownloadPage, ResizePage, ColorPage]

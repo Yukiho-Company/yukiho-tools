@@ -1,6 +1,6 @@
 ## Como instalar
 
-1. Baixe o **YukihoTools-Setup.exe** logo abaixo, em "Assets".
+1. Baixe o **Yukiho-Setup.exe** logo abaixo, em "Assets".
 2. Abra o arquivo e clique em **Avançar** até terminar.
 3. O Yukiho Tools aparece na área de trabalho e no menu Iniciar.
 

@@ -15,7 +15,7 @@ if exist "%ISCC%" (
     echo Inno Setup nao encontrado, o instalador nao foi gerado.
 )
 echo.
-echo Pronto: dist\YukihoTools\YukihoTools.exe e dist\YukihoTools-Setup.exe
+echo Pronto: dist\YukihoTools\YukihoTools.exe e dist\Yukiho-Setup.exe
 goto :eof
 :erro
 echo.

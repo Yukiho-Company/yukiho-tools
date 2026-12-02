@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Yukiho-Company/yukiho-tools/releases/latest/download/YukihoTools-Setup.exe"><b>Baixar o Yukiho Tools para Windows</b></a>
+  <a href="https://github.com/Yukiho-Company/yukiho-tools/releases/latest/download/Yukiho-Setup.exe"><b>Baixar o Yukiho Tools para Windows</b></a>
 </p>
 
 ---
 
 ## Instalação
 
-1. Clique em **[Baixar o Yukiho Tools para Windows](https://github.com/Yukiho-Company/yukiho-tools/releases/latest/download/YukihoTools-Setup.exe)**. O arquivo `YukihoTools-Setup.exe` vai para a sua pasta de Downloads.
+1. Clique em **[Baixar o Yukiho Tools para Windows](https://github.com/Yukiho-Company/yukiho-tools/releases/latest/download/Yukiho-Setup.exe)**. O arquivo `Yukiho-Setup.exe` vai para a sua pasta de Downloads.
 2. Abra o arquivo e clique em **Avançar** até terminar.
 3. Pronto. O Yukiho Tools aparece na área de trabalho e no menu Iniciar.
 
@@ -38,7 +38,6 @@ Prefere não instalar nada? Baixe o [YukihoTools-Portatil.zip](https://github.co
 - **Baixar vídeos**: YouTube, TikTok, Instagram, X, Facebook e outros sites. Mostra a miniatura antes de baixar, baixa até 50 links de uma vez e pode comprimir o vídeo depois.
 - **Redimensionar e cortar**: muda o tamanho de várias imagens de uma vez, tira bordas automaticamente ou corta a área que você marcar.
 - **Cores**: brilho, contraste, saturação, matiz, temperatura, nitidez, preto e branco, sépia e colorir foto preto e branco, com prévia ao vivo.
-- **Remover fundo**: em breve.
 
 ## Como usar
 

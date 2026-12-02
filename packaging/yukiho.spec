@@ -23,7 +23,7 @@ a = Analysis(
     datas=datas,
     hiddenimports=hiddenimports,
     excludes=[
-        "tkinter", "customtkinter", "tkinterdnd2", "rembg", "onnxruntime", "torch", "matplotlib", "IPython",
+        "tkinter", "customtkinter", "tkinterdnd2", "torch", "matplotlib", "IPython",
         "pytest", "PyQt5", "PyQt6", "PySide6.QtQml", "PySide6.QtQuick", "PySide6.QtQuickWidgets", "PySide6.QtPdf",
         "PySide6.QtNetwork", "PySide6.QtOpenGL", "PySide6.QtOpenGLWidgets", "PySide6.QtSql", "PySide6.QtTest",
         "PySide6.QtDesigner", "PySide6.QtHelp", "PySide6.QtXml", "PySide6.QtPrintSupport", "PySide6.QtDBus",
